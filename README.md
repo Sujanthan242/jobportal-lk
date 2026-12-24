@@ -13,7 +13,7 @@
 
 ## Demo Video
 
-▶️ [Watch the 84-second demo](docs/demo.mp4) — job search, candidate registration,
+▶️ [Watch the 2:30 demo](docs/demo.mp4) — job search, candidate registration,
 applying for a job, and the company view of received applications.
 
 ## Key Features
